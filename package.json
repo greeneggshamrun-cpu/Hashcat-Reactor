@@ -49,7 +49,19 @@
     ],
     "files": [
       "dist/**/*",
-      "electron.js"
+      "electron.js",
+      "!dist/*.AppImage",
+      "!dist/*.deb",
+      "!dist/*.exe",
+      "!dist/*.dmg",
+      "!dist/*.zip",
+      "!dist/*.snap",
+      "!dist/*.blockmap",
+      "!dist/*.yml",
+      "!dist/linux-unpacked/**",
+      "!dist/win-unpacked/**",
+      "!dist/mac/**",
+      "!dist/mac-arm64/**"
     ],
     "directories": {
       "buildResources": "build"
